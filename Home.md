@@ -7,7 +7,6 @@ Scrapbook X AutoSave must work with ScrapBook installed. Make sure you have a co
 
 If you had other ScrapBook AutoSave version installed on the Firefox, disable or remove all of them first to prevent a potential conflict.
 
-Now, go to the downloads list below and download and install a desired version.
+Now, go to the [Firefox Addon](https://addons.mozilla.org/en-us/firefox/addon/scrapbookx-autosave/) page and install a desired version.
 
-## History
-See [here](https://raw.githubusercontent.com/danny0838/firefox-scrapbook-autosave/master/RELEASE.txt) for the full revision history.
+The full revision history is available [here](https://raw.githubusercontent.com/danny0838/firefox-scrapbook-autosave/master/RELEASE.txt).
