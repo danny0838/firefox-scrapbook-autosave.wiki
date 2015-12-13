@@ -9,7 +9,5 @@ If you had other ScrapBook AutoSave version installed on the Firefox, disable or
 
 Now, go to the downloads list below and download and install a desired version.
 
-## Downloads
+## History
 See [here](https://raw.githubusercontent.com/danny0838/firefox-scrapbook-autosave/master/RELEASE.txt) for the full revision history.
-
-* [Scrapbook X AutoSave 1.4.1](http://github.com/danny0838/firefox-scrapbook-autosave/wiki/files/firefox-scrapbookx-autosave-1.4.1.xpi)
